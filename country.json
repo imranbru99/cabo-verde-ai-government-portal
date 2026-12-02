@@ -1,0 +1,814 @@
+{
+  "name": "Cabo Verde",
+  "slug": "cabo-verde",
+  "iso2": "CV",
+  "accent": "#003893",
+  "capital": "Praia",
+  "officialName": "Republic of Cabo Verde",
+  "tagline": "Praia files of the Carvalho government, from the national identity card to maritime affairs",
+  "population": "~520,000 (2025 estimate)",
+  "departmentsOnline": 12,
+  "languages": [
+    "Portuguese"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Foreign affairs, communities, and defence are one minister because the diaspora is larger than the islands",
+    "Transport is a maritime ministry",
+    "Nine inhabited islands are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education-vocational-training-and-science",
+    "ministry-of-finance",
+    "ministry-of-state-family-inclusion-and-social-development",
+    "ministry-of-foreign-affairs-communities-and-defence",
+    "ministry-of-internal-administration"
+  ],
+  "nationalFocus": "Carvalho's Praia government: the national identity card, maritime transport, and the diaspora desk inside foreign affairs.",
+  "geo": {
+    "levels": [
+      "Island",
+      "Municipality",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Santiago",
+        "districts": [
+          {
+            "name": "Praia",
+            "areas": [
+              "Praia",
+              "Santa Catarina"
+            ]
+          },
+          {
+            "name": "Santa Catarina",
+            "areas": [
+              "Santa Catarina",
+              "Praia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "São Vicente",
+        "districts": [
+          {
+            "name": "Mindelo",
+            "areas": [
+              "Mindelo",
+              "São Pedro"
+            ]
+          },
+          {
+            "name": "São Pedro",
+            "areas": [
+              "São Pedro",
+              "Mindelo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santo Antão",
+        "districts": [
+          {
+            "name": "Ribeira Grande",
+            "areas": [
+              "Ribeira Grande",
+              "Porto Novo"
+            ]
+          },
+          {
+            "name": "Porto Novo",
+            "areas": [
+              "Porto Novo",
+              "Ribeira Grande"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fogo",
+        "districts": [
+          {
+            "name": "São Filipe",
+            "areas": [
+              "São Filipe",
+              "Mosteiros"
+            ]
+          },
+          {
+            "name": "Mosteiros",
+            "areas": [
+              "Mosteiros",
+              "São Filipe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sal",
+        "districts": [
+          {
+            "name": "Espargos",
+            "areas": [
+              "Espargos",
+              "Santa Maria"
+            ]
+          },
+          {
+            "name": "Santa Maria",
+            "areas": [
+              "Santa Maria",
+              "Espargos"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boa Vista",
+        "districts": [
+          {
+            "name": "Sal Rei",
+            "areas": [
+              "Sal Rei",
+              "Rabil"
+            ]
+          },
+          {
+            "name": "Rabil",
+            "areas": [
+              "Rabil",
+              "Sal Rei"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "São Nicolau",
+        "districts": [
+          {
+            "name": "Ribeira Brava",
+            "areas": [
+              "Ribeira Brava",
+              "Tarrafal de São Nicolau"
+            ]
+          },
+          {
+            "name": "Tarrafal de São Nicolau",
+            "areas": [
+              "Tarrafal de São Nicolau",
+              "Ribeira Brava"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maio",
+        "districts": [
+          {
+            "name": "Vila do Maio",
+            "areas": [
+              "Vila do Maio",
+              "Barreiro"
+            ]
+          },
+          {
+            "name": "Barreiro",
+            "areas": [
+              "Barreiro",
+              "Vila do Maio"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brava",
+        "districts": [
+          {
+            "name": "Nova Sintra",
+            "areas": [
+              "Nova Sintra",
+              "Furna"
+            ]
+          },
+          {
+            "name": "Furna",
+            "areas": [
+              "Furna",
+              "Nova Sintra"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Semi-presidential republic. The president is head of state. The prime minister, who needs the National Assembly, leads the government. The islands are the administrative map.",
+  "executive": "Verified 2 December 2026: President José Maria Neves; Prime Minister Francisco Carvalho since 19 June 2026, who also holds finance. Lúcio Fernandes holds health. Arnaldo Brito holds education, vocational training, and science.",
+  "repoDescription": "Cabo Verde portal for Francisco Carvalho's Praia government: the national identity card, maritime affairs, and the diaspora desk. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Cape_Verde",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Lúcio Fernandes holds health in the Carvalho cabinet. Public hospitals on Santiago and São Vicente are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Cartão de utente",
+          "description": "Cartão de utente is filed with Ministry of Health. Lúcio Fernandes holds health in the Carvalho cabinet. Public hospitals on Santiago and São Vicente are this ministry."
+        },
+        {
+          "name": "Referência hospitalar",
+          "description": "Referência hospitalar is filed with Ministry of Health. Lúcio Fernandes holds health in the Carvalho cabinet. Public hospitals on Santiago and São Vicente are this ministry."
+        },
+        {
+          "name": "Certificado de vacinação",
+          "description": "Certificado de vacinação is filed with Ministry of Health. Lúcio Fernandes holds health in the Carvalho cabinet. Public hospitals on Santiago and São Vicente are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Cartão de utente file, so Ministry of Health sends the applicant back.",
+        "Referência hospitalar slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de vacinação was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Health will not open a Cartão de utente file from a phone photo alone.",
+        "Keep the stamped receipt for Referência hospitalar with the cartão nacional de identificação until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cartão de utente",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cartão de utente",
+              "body": "Lúcio Fernandes holds health in the Carvalho cabinet. Public hospitals on Santiago and São Vicente are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Cartão de utente form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cartão de utente receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-vocational-training-and-science",
+      "name": "Ministry of Education, Vocational Training and Science",
+      "description": "Arnaldo Brito holds education, vocational training, and science. Schools and the vocational file start here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is filed with Ministry of Education, Vocational Training and Science. Arnaldo Brito holds education, vocational training, and science. Schools and the vocational file start here."
+        },
+        {
+          "name": "Certificado de habilitações",
+          "description": "Certificado de habilitações is filed with Ministry of Education, Vocational Training and Science. Arnaldo Brito holds education, vocational training, and science. Schools and the vocational file start here."
+        },
+        {
+          "name": "Dossier de formação",
+          "description": "Dossier de formação is filed with Ministry of Education, Vocational Training and Science. Arnaldo Brito holds education, vocational training, and science. Schools and the vocational file start here."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Matrícula escolar file, so Ministry of Education, Vocational Training and Science sends the applicant back.",
+        "Certificado de habilitações slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de formação was issued without the stamp Ministry of Education, Vocational Training and Science requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Education, Vocational Training and Science will not open a Matrícula escolar file from a phone photo alone.",
+        "Keep the stamped receipt for Certificado de habilitações with the cartão nacional de identificação until Ministry of Education, Vocational Training and Science marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Matrícula escolar",
+              "body": "Arnaldo Brito holds education, vocational training, and science. Schools and the vocational file start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Matrícula escolar form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Matrícula escolar receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Francisco Carvalho holds finance as prime minister. The Direção Nacional de Receitas do Estado collects tax.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Declaração fiscal DNRE",
+          "description": "Declaração fiscal DNRE is filed with Ministry of Finance. Francisco Carvalho holds finance as prime minister. The Direção Nacional de Receitas do Estado collects tax."
+        },
+        {
+          "name": "Certidão de dívida",
+          "description": "Certidão de dívida is filed with Ministry of Finance. Francisco Carvalho holds finance as prime minister. The Direção Nacional de Receitas do Estado collects tax."
+        },
+        {
+          "name": "Desalfandegamento",
+          "description": "Desalfandegamento is filed with Ministry of Finance. Francisco Carvalho holds finance as prime minister. The Direção Nacional de Receitas do Estado collects tax."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Declaração fiscal DNRE file, so Ministry of Finance sends the applicant back.",
+        "Certidão de dívida slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Desalfandegamento was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Finance will not open a Declaração fiscal DNRE file from a phone photo alone.",
+        "Keep the stamped receipt for Certidão de dívida with the cartão nacional de identificação until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Declaração fiscal DNRE",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Declaração fiscal DNRE",
+              "body": "Francisco Carvalho holds finance as prime minister. The Direção Nacional de Receitas do Estado collects tax. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Declaração fiscal DNRE form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Declaração fiscal DNRE receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-state-family-inclusion-and-social-development",
+      "name": "Ministry of State, Family, Inclusion and Social Development",
+      "description": "Adelsia Almeida holds state, family, inclusion, and social development. Residents open the file in Praia and must show the cartão nacional de identificação.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Prestação social",
+          "description": "Prestação social is filed with Ministry of State, Family, Inclusion and Social Development. Adelsia Almeida holds state, family, inclusion, and social development. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Dossier de inclusão",
+          "description": "Dossier de inclusão is filed with Ministry of State, Family, Inclusion and Social Development. Adelsia Almeida holds state, family, inclusion, and social development. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Apoio familiar",
+          "description": "Apoio familiar is filed with Ministry of State, Family, Inclusion and Social Development. Adelsia Almeida holds state, family, inclusion, and social development. Residents open the file in Praia and must show the cartão nacional de identificação."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Prestação social file, so Ministry of State, Family, Inclusion and Social Development sends the applicant back.",
+        "Dossier de inclusão slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Apoio familiar was issued without the stamp Ministry of State, Family, Inclusion and Social Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of State, Family, Inclusion and Social Development will not open a Prestação social file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier de inclusão with the cartão nacional de identificação until Ministry of State, Family, Inclusion and Social Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Prestação social",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Prestação social",
+              "body": "Adelsia Almeida holds state, family, inclusion, and social development. Residents open the file in Praia and must show the cartão nacional de identificação. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Prestação social form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Prestação social receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-communities-and-defence",
+      "name": "Ministry of Foreign Affairs, Communities and Defence",
+      "description": "Manuel Amante da Rosa holds foreign affairs, the emigrant communities, and defence in one portfolio.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Registo consular",
+          "description": "Registo consular is filed with Ministry of Foreign Affairs, Communities and Defence. Manuel Amante da Rosa holds foreign affairs, the emigrant communities, and defence in one portfolio."
+        },
+        {
+          "name": "Cartão de comunidade",
+          "description": "Cartão de comunidade is filed with Ministry of Foreign Affairs, Communities and Defence. Manuel Amante da Rosa holds foreign affairs, the emigrant communities, and defence in one portfolio."
+        },
+        {
+          "name": "Certificado militar",
+          "description": "Certificado militar is filed with Ministry of Foreign Affairs, Communities and Defence. Manuel Amante da Rosa holds foreign affairs, the emigrant communities, and defence in one portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Registo consular file, so Ministry of Foreign Affairs, Communities and Defence sends the applicant back.",
+        "Cartão de comunidade slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado militar was issued without the stamp Ministry of Foreign Affairs, Communities and Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Foreign Affairs, Communities and Defence will not open a Registo consular file from a phone photo alone.",
+        "Keep the stamped receipt for Cartão de comunidade with the cartão nacional de identificação until Ministry of Foreign Affairs, Communities and Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registo consular",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registo consular",
+              "body": "Manuel Amante da Rosa holds foreign affairs, the emigrant communities, and defence in one portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Registo consular form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registo consular receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-internal-administration",
+      "name": "Ministry of Internal Administration",
+      "description": "Carlos Sena holds internal administration. The national identity card and the passport start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Cartão nacional de identificação",
+          "description": "Cartão nacional de identificação is filed with Ministry of Internal Administration. Carlos Sena holds internal administration. The national identity card and the passport start here."
+        },
+        {
+          "name": "Passaporte",
+          "description": "Passaporte is filed with Ministry of Internal Administration. Carlos Sena holds internal administration. The national identity card and the passport start here."
+        },
+        {
+          "name": "Certificado de residência",
+          "description": "Certificado de residência is filed with Ministry of Internal Administration. Carlos Sena holds internal administration. The national identity card and the passport start here."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Cartão nacional de identificação file, so Ministry of Internal Administration sends the applicant back.",
+        "Passaporte slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de residência was issued without the stamp Ministry of Internal Administration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Internal Administration will not open a Cartão nacional de identificação file from a phone photo alone.",
+        "Keep the stamped receipt for Passaporte with the cartão nacional de identificação until Ministry of Internal Administration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cartão nacional de identificação",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cartão nacional de identificação",
+              "body": "Carlos Sena holds internal administration. The national identity card and the passport start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Cartão nacional de identificação form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cartão nacional de identificação receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-parliamentary-affairs",
+      "name": "Ministry of Justice and Parliamentary Affairs",
+      "description": "Clóvis Silva holds justice and parliamentary affairs. Residents open the file in Praia and must show the cartão nacional de identificação.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Registo criminal",
+          "description": "Registo criminal is filed with Ministry of Justice and Parliamentary Affairs. Clóvis Silva holds justice and parliamentary affairs. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Cópia de sentença",
+          "description": "Cópia de sentença is filed with Ministry of Justice and Parliamentary Affairs. Clóvis Silva holds justice and parliamentary affairs. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Nota parlamentar",
+          "description": "Nota parlamentar is filed with Ministry of Justice and Parliamentary Affairs. Clóvis Silva holds justice and parliamentary affairs. Residents open the file in Praia and must show the cartão nacional de identificação."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Registo criminal file, so Ministry of Justice and Parliamentary Affairs sends the applicant back.",
+        "Cópia de sentença slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nota parlamentar was issued without the stamp Ministry of Justice and Parliamentary Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Justice and Parliamentary Affairs will not open a Registo criminal file from a phone photo alone.",
+        "Keep the stamped receipt for Cópia de sentença with the cartão nacional de identificação until Ministry of Justice and Parliamentary Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registo criminal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registo criminal",
+              "body": "Clóvis Silva holds justice and parliamentary affairs. Residents open the file in Praia and must show the cartão nacional de identificação. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Registo criminal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registo criminal receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-rural-development-and-fisheries",
+      "name": "Ministry of Agriculture, Rural Development and Fisheries",
+      "description": "Eveline Ramos holds agriculture, rural development, and fisheries. Residents open the file in Praia and must show the cartão nacional de identificação.",
+      "icon": "Fish",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Licença de pesca",
+          "description": "Licença de pesca is filed with Ministry of Agriculture, Rural Development and Fisheries. Eveline Ramos holds agriculture, rural development, and fisheries. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Registo agrícola",
+          "description": "Registo agrícola is filed with Ministry of Agriculture, Rural Development and Fisheries. Eveline Ramos holds agriculture, rural development, and fisheries. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Certificado veterinário",
+          "description": "Certificado veterinário is filed with Ministry of Agriculture, Rural Development and Fisheries. Eveline Ramos holds agriculture, rural development, and fisheries. Residents open the file in Praia and must show the cartão nacional de identificação."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Licença de pesca file, so Ministry of Agriculture, Rural Development and Fisheries sends the applicant back.",
+        "Registo agrícola slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado veterinário was issued without the stamp Ministry of Agriculture, Rural Development and Fisheries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Agriculture, Rural Development and Fisheries will not open a Licença de pesca file from a phone photo alone.",
+        "Keep the stamped receipt for Registo agrícola with the cartão nacional de identificação until Ministry of Agriculture, Rural Development and Fisheries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licença de pesca",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licença de pesca",
+              "body": "Eveline Ramos holds agriculture, rural development, and fisheries. Residents open the file in Praia and must show the cartão nacional de identificação. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Licença de pesca form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licença de pesca receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-climate-action-and-energy",
+      "name": "Ministry of Environment, Climate Action and Energy",
+      "description": "Carlos Alberto Ramos Varela holds environment, climate action, and energy. Residents open the file in Praia and must show the cartão nacional de identificação.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Licença ambiental",
+          "description": "Licença ambiental is filed with Ministry of Environment, Climate Action and Energy. Carlos Alberto Ramos Varela holds environment, climate action, and energy. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Contrato de eletricidade",
+          "description": "Contrato de eletricidade is filed with Ministry of Environment, Climate Action and Energy. Carlos Alberto Ramos Varela holds environment, climate action, and energy. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Dossier climático",
+          "description": "Dossier climático is filed with Ministry of Environment, Climate Action and Energy. Carlos Alberto Ramos Varela holds environment, climate action, and energy. Residents open the file in Praia and must show the cartão nacional de identificação."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Licença ambiental file, so Ministry of Environment, Climate Action and Energy sends the applicant back.",
+        "Contrato de eletricidade slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier climático was issued without the stamp Ministry of Environment, Climate Action and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Environment, Climate Action and Energy will not open a Licença ambiental file from a phone photo alone.",
+        "Keep the stamped receipt for Contrato de eletricidade with the cartão nacional de identificação until Ministry of Environment, Climate Action and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licença ambiental",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licença ambiental",
+              "body": "Carlos Alberto Ramos Varela holds environment, climate action, and energy. Residents open the file in Praia and must show the cartão nacional de identificação. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Licença ambiental form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licença ambiental receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-maritime-affairs",
+      "name": "Ministry of Transport and Maritime Affairs",
+      "description": "João do Carmo holds transport and maritime affairs. Ferry and port papers are this desk.",
+      "icon": "Ship",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Carta de navegação",
+          "description": "Carta de navegação is filed with Ministry of Transport and Maritime Affairs. João do Carmo holds transport and maritime affairs. Ferry and port papers are this desk."
+        },
+        {
+          "name": "Licença portuária",
+          "description": "Licença portuária is filed with Ministry of Transport and Maritime Affairs. João do Carmo holds transport and maritime affairs. Ferry and port papers are this desk."
+        },
+        {
+          "name": "Queixa de ferry",
+          "description": "Queixa de ferry is filed with Ministry of Transport and Maritime Affairs. João do Carmo holds transport and maritime affairs. Ferry and port papers are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Carta de navegação file, so Ministry of Transport and Maritime Affairs sends the applicant back.",
+        "Licença portuária slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Queixa de ferry was issued without the stamp Ministry of Transport and Maritime Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Transport and Maritime Affairs will not open a Carta de navegação file from a phone photo alone.",
+        "Keep the stamped receipt for Licença portuária with the cartão nacional de identificação until Ministry of Transport and Maritime Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carta de navegação",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carta de navegação",
+              "body": "João do Carmo holds transport and maritime affairs. Ferry and port papers are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Carta de navegação form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carta de navegação receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-trade-and-energy",
+      "name": "Ministry of Industry, Trade and Energy",
+      "description": "Alexandre Dias Monteiro holds industry, trade, and energy, beside the climate minister's energy file.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Licença industrial",
+          "description": "Licença industrial is filed with Ministry of Industry, Trade and Energy. Alexandre Dias Monteiro holds industry, trade, and energy, beside the climate minister's energy file."
+        },
+        {
+          "name": "Registo comercial",
+          "description": "Registo comercial is filed with Ministry of Industry, Trade and Energy. Alexandre Dias Monteiro holds industry, trade, and energy, beside the climate minister's energy file."
+        },
+        {
+          "name": "Licença de comércio",
+          "description": "Licença de comércio is filed with Ministry of Industry, Trade and Energy. Alexandre Dias Monteiro holds industry, trade, and energy, beside the climate minister's energy file."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Licença industrial file, so Ministry of Industry, Trade and Energy sends the applicant back.",
+        "Registo comercial slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licença de comércio was issued without the stamp Ministry of Industry, Trade and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Industry, Trade and Energy will not open a Licença industrial file from a phone photo alone.",
+        "Keep the stamped receipt for Registo comercial with the cartão nacional de identificação until Ministry of Industry, Trade and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licença industrial",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licença industrial",
+              "body": "Alexandre Dias Monteiro holds industry, trade, and energy, beside the climate minister's energy file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Licença industrial form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licença industrial receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-creative-industries-youth-and-sports",
+      "name": "Ministry of Culture, Creative Industries, Youth and Sports",
+      "description": "António Duarte holds culture, creative industries, youth, and sports. Residents open the file in Praia and must show the cartão nacional de identificação.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Registo de associação cultural",
+          "description": "Registo de associação cultural is filed with Ministry of Culture, Creative Industries, Youth and Sports. António Duarte holds culture, creative industries, youth, and sports. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Programa de juventude",
+          "description": "Programa de juventude is filed with Ministry of Culture, Creative Industries, Youth and Sports. António Duarte holds culture, creative industries, youth, and sports. Residents open the file in Praia and must show the cartão nacional de identificação."
+        },
+        {
+          "name": "Licença de espetáculo",
+          "description": "Licença de espetáculo is filed with Ministry of Culture, Creative Industries, Youth and Sports. António Duarte holds culture, creative industries, youth, and sports. Residents open the file in Praia and must show the cartão nacional de identificação."
+        }
+      ],
+      "commonIssues": [
+        "The cartão nacional de identificação spelling does not match the Registo de associação cultural file, so Ministry of Culture, Creative Industries, Youth and Sports sends the applicant back.",
+        "Programa de juventude slots in Praia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licença de espetáculo was issued without the stamp Ministry of Culture, Creative Industries, Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cartão nacional de identificação. Ministry of Culture, Creative Industries, Youth and Sports will not open a Registo de associação cultural file from a phone photo alone.",
+        "Keep the stamped receipt for Programa de juventude with the cartão nacional de identificação until Ministry of Culture, Creative Industries, Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registo de associação cultural",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registo de associação cultural",
+              "body": "António Duarte holds culture, creative industries, youth, and sports. Residents open the file in Praia and must show the cartão nacional de identificação. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cartão nacional de identificação to the form",
+              "body": "The name and number on the cartão nacional de identificação must match the Registo de associação cultural form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registo de associação cultural receipt before you leave Praia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
